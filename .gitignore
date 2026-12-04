@@ -1,0 +1,18 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & Build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
