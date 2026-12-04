@@ -10,3 +10,7 @@ A clean-room personal operating system starter repository built for live class d
 - [`IDENTITY.md`](./IDENTITY.md) — Who PAX is, relationship boundaries, and blank Owner Profile template
 - [`PERSONA.md`](./PERSONA.md) — Voice, directness, adversarial pushback protocol, and banned speech patterns
 - [`AGREEMENTS.md`](./AGREEMENTS.md) — Hard laws, proof-before-done, approval gates, and security boundaries
+
+## Memory System
+
+- [`memory/`](./memory/README.md) — Zero-RAM Git-backed Markdown memory (`STATE.md`, `LESSONS.md`, `decisions/`, `sessions/`)
